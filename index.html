@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>CV | Creative Web Profile</title>
+
+<style>
+:root{
+    --primary:#ff6f61;
+    --secondary:#6a5af9;
+    --accent:#43cea2;
+    --dark:#1e1e2f;
+    --light:#f4f4f9;
+}
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:linear-gradient(120deg,var(--secondary),var(--primary));
+    transition:0.5s;
+}
+
+.container{
+    max-width:1100px;
+    margin:40px auto;
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+}
+
+/* HEADER */
+.header{
+    display:flex;
+    align-items:center;
+    gap:30px;
+    padding:40px;
+    background:linear-gradient(135deg,var(--accent),var(--secondary));
+    color:white;
+}
+
+.photo{
+    width:140px;
+    height:140px;
+    border-radius:50%;
+    background:rgba(255,255,255,0.4);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow: hidden;
+}
+
+
+.header h1{
+    margin:0;
+    font-size:34px;
+}
+
+.header p{
+    margin-top:8px;
+    font-size:18px;
+    opacity:.9;
+}
+
+ .photo img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* CONTENT */
+.content{
+    padding:35px;
+}
+
+.section{
+    margin-bottom:35px;
+}
+
+.section h2{
+    margin-bottom:15px;
+    color:var(--secondary);
+    border-left:8px solid var(--primary);
+    padding-left:12px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+/* SKILLS */
+.skill{
+    background:linear-gradient(135deg,var(--secondary),var(--primary));
+    color:white;
+    padding:15px;
+    border-radius:15px;
+    text-align:center;
+    transition:.3s;
+}
+
+.skill:hover{
+    transform:translateY(-5px);
+}
+
+/* TIMELINE */
+.timeline{
+    border-left:4px solid var(--accent);
+    padding-left:20px;
+}
+
+.timeline div{
+    margin-bottom:15px;
+}
+
+/* PROJECT */
+.project{
+    background:#f4f4f9;
+    padding:20px;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.project:hover{
+    background:var(--accent);
+    color:white;
+}
+
+/* CONTACT */
+.contact p{
+    margin:8px 0;
+}
+
+/* BUTTONS */
+.buttons{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+.btn{
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:linear-gradient(135deg,var(--primary),var(--secondary));
+    color:white;
+    cursor:pointer;
+    font-size:15px;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+/* DARK MODE */
+.dark{
+    background:linear-gradient(120deg,#111,#333);
+}
+
+.dark .container{
+    background:var(--dark);
+    color:#f1f1f1;
+}
+
+.dark .section h2{
+    color:var(--accent);
+}
+
+.dark .project{
+    background:#2c2c3e;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+      <div class="photo">
+  <img src="WhatsApp Image 2026-02-09 at 00.24.27.jpeg" alt="Foto Profil">
+</div>
+
+        <div>
+            <h1>Mar'ie Rizqullah Khairan Damanik</h1>
+            <p>Mahasiswa S1 Teknologi Informasi</p>
+        </div>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+
+        <div class="section">
+            <h2>✨ Tentang Saya</h2>
+            <p>
+                Saya adalah mahasiswa yang menyukai pengembangan web,
+                desain interaktif, dan teknologi digital modern.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>🎓 Pendidikan</h2>
+            <div class="timeline">
+                <div>2025 – Sekarang : S1 Teknologi Informasi – Universitas Sumatera Utara</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>🧠 Keahlian</h2>
+            <div class="grid">
+                <div class="skill">HTML & CSS</div>
+                <div class="skill">Javascript</div>
+                <div class="skill">Git & GitHub</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>🚀 Proyek</h2>
+            <div class="grid">
+                <div class="project">
+                    <h3>Web CV Online</h3>
+                    <p>CV digital berbasis HTML, CSS, JavaScript.</p>
+                </div>
+                <div class="project">
+                    <h3>Website Portofolio</h3>
+                    <p>Web statis dengan desain modern dan responsif.</p>
+                </div>
+                <div class="project">
+                    <h3>Landing Page Produk</h3>
+                    <p>Landing page promosi dengan UI menarik.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section contact">
+            <h2>📞 Kontak</h2>
+            <p>Email : rizqullahmarr@gmail.com</p>
+            <p>WhatsApp : 081234567890</p>
+            <p>GitHub : github.com/Mar1701</p>
+        </div>
+
+        <div class="buttons">
+            <button class="btn" onclick="toggleDark()">🌙 Dark Mode</button>
+        </div>
+
+    </div>
+</div>
+
+<script>
+function toggleDark(){
+    document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>
